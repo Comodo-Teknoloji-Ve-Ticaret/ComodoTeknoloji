@@ -112,6 +112,48 @@ export type Product = {
   sources: { label: string; url: string }[];
   relatedSolutions: string[];
   updatedAt: string;
+
+  // ── Satış sayfası alanları (isteğe bağlı) ──
+  /** Kısa ürün adı (menü ve kartlar için) */
+  shortName?: string;
+  /** Sayfa H1'i (yoksa ürün adı kullanılır) */
+  h1?: string;
+  /** Menü ve kartlarda görünen kısa açıklama */
+  excerpt?: string;
+  /** schema.org applicationCategory (varsayılan BusinessApplication) */
+  applicationCategory?: string;
+  /** Hero altında görünen teknik etiketler, örn. "UHF 865–868 MHz" */
+  specs?: string[];
+  /** Ürünle önce / sonra karşılaştırması */
+  beforeAfter?: { before: string[]; after: string[] };
+  /** İşletmeye kazandırdıkları */
+  benefits?: { title: string; text: string }[];
+  /** Modül listesi */
+  modules?: { title: string; text: string; items: string[] }[];
+  /** Platform / donanım bileşenleri */
+  platforms?: { title: string; text: string }[];
+  /** Soru formatında GEO blokları */
+  sections?: QaSection[];
+  /** Amortisman hesaplayıcı ayarları; değerler örnektir, kullanıcı değiştirir */
+  roi?: RoiConfig;
+  /** Risk tersine çevirme teklifi (demo / pilot) */
+  demoOffer?: { title: string; text: string; cta: string };
+  /** İlgili bilgi bankası yazıları (slug) */
+  relatedPosts?: string[];
+};
+
+export type RoiConfig = {
+  /** Elle yapılan iş: aylık saat */
+  laborLabel: string;
+  laborHint: string;
+  laborHours: number;
+  laborSavingPct: number;
+  /** Kayıp / hata maliyeti: aylık TL */
+  lossLabel: string;
+  lossHint: string;
+  lossValue: number;
+  lossSavingPct: number;
+  hourlyCost: number;
 };
 
 export type Project = {

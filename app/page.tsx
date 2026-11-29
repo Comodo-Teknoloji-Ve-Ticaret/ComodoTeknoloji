@@ -14,6 +14,7 @@ import { WhyComodo } from "@/components/sections/home/WhyComodo";
 import { DigitalGrowth } from "@/components/sections/home/DigitalGrowth";
 import { ScrollStory } from "@/components/sections/home/ScrollStory";
 import { Portfolio } from "@/components/sections/Portfolio";
+import { ProductsGrid } from "@/components/sections/ProductsGrid";
 import { LogoMarquee } from "@/components/sections/LogoMarquee";
 import { Objections } from "@/components/sections/Objections";
 import { Process } from "@/components/sections/Process";
@@ -42,6 +43,7 @@ export default function HomePage() {
       <ScrollStory />
       <DigitalGrowth />
       <Portfolio limit={6} showSoftware={false} />
+      <ProductsGrid />
       <SolutionsGrid />
       <WhyComodo />
       <SectorCards />

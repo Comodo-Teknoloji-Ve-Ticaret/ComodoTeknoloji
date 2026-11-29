@@ -1,3 +1,4 @@
+import { ownProducts } from "./products-own";
 import type { Product } from "./types";
 
 /**
@@ -10,9 +11,11 @@ import type { Product } from "./types";
 const T = "[DOLDURULACAK]";
 
 export const products: Product[] = [
+  ...ownProducts,
   {
     slug: "comodo-xcitium",
     status: "draft",
+    applicationCategory: "SecurityApplication",
     name: "[DOLDURULACAK: Comodo / Xcitium ürün adı]",
     brand: "Xcitium (Comodo)",
     category: "Uç nokta güvenliği (EDR)",

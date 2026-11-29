@@ -133,6 +133,7 @@ export const rfidAiSolutions: Solution[] = [
     relatedSectors: ["otel-ve-resort", "fabrika-ve-osb", "avm-ve-site-yonetimi"],
     relatedTools: [],
     relatedRegions: ["belek", "kepez", "alanya"],
+    relatedProducts: ["comodorfid-otel-envanter", "suru-yonetim-sistemi"],
     updatedAt: UPDATED,
   },
 
@@ -235,6 +236,7 @@ export const rfidAiSolutions: Solution[] = [
     relatedSectors: ["otel-ve-resort", "klinik-ve-ofis"],
     relatedTools: [],
     relatedRegions: ["belek", "manavgat", "alanya", "kemer"],
+    relatedProducts: ["comodorfid-otel-envanter"],
     updatedAt: UPDATED,
   },
 
@@ -249,7 +251,7 @@ export const rfidAiSolutions: Solution[] = [
     icon: "hotel",
     excerpt: "Havuz havlusu, çarşaf ve üniforma takibi, demirbaş sayımı ve personel kartlı geçiş; PMS entegrasyonlu.",
     definition:
-      "Otel RFID çözümleri; havuz ve plaj havlusu, çarşaf, nevresim, personel üniforması ve demirbaşların RFID etiketlerle otomatik sayılması, personel ve misafir kartlı geçişlerinin yönetilmesi ve bu verilerin PMS ile ilişkilendirilmesidir. Antalya'daki otel ve resortlar için kat, havuz, çamaşırhane ve depo noktalarında okuma altyapısı, yazılım ve raporlama kuruyoruz.",
+      "Otel RFID çözümleri; havuz ve plaj havlusu, çarşaf, nevresim, personel üniforması ve demirbaşların RFID etiketlerle otomatik sayılması, personel ve misafir kartlı geçişlerinin yönetilmesi ve bu verilerin PMS ile ilişkilendirilmesidir. Kendi geliştirdiğimiz ComodoRFID ile Antalya'daki otel ve resortlarda oda oda sayım, zimmet, çamaşırhane transferi ve kayıp raporunu tek panelde topluyoruz.",
     serviceType: "Otel RFID tekstil, demirbaş ve geçiş kontrol sistemi",
     audience: [
       "Her şey dahil resortlar ve büyük oteller",
@@ -329,6 +331,7 @@ export const rfidAiSolutions: Solution[] = [
     relatedSectors: ["otel-ve-resort"],
     relatedTools: ["ag-yenileme-hesaplayici"],
     relatedRegions: ["belek", "kemer", "alanya", "manavgat"],
+    relatedProducts: ["comodorfid-otel-envanter", "hotalyze"],
     updatedAt: UPDATED,
   },
 
@@ -457,7 +460,7 @@ export const rfidAiSolutions: Solution[] = [
     icon: "livestock",
     excerpt: "RFID küpe okuma, ahır kamerası ve görüntü işleme ile hayvan kimliği, hareketlilik ve davranış takibi.",
     definition:
-      "Büyükbaş takip sistemi; ineklerin RFID kulak küpesi veya boyun tasmasıyla tanımlanması, ahır ve padok kameralarının görüntü işlemeyle analiz edilmesi ve hareketlilik, yemlik-suluk ziyareti, doğum yaklaşması gibi davranış değişikliklerinin sürü yönetim panelinde izlenmesidir. Antalya ve çevresindeki çiftliklere kamera, RFID, network ve yazılımı birlikte kuruyoruz.",
+      "Büyükbaş takip sistemi; ineklerin RFID kulak küpesi veya boyun tasmasıyla tanımlanması, ahır ve padok kameralarının görüntü işlemeyle analiz edilmesi ve hareketlilik, yemlik-suluk ziyareti, doğum yaklaşması gibi davranış değişikliklerinin sürü yönetim panelinde izlenmesidir. Kendi geliştirdiğimiz Sürü Yönetim Sistemi'ni; RFID el terminali, kantar istasyonu, kamera ve network altyapısıyla birlikte çiftliklere kuruyoruz.",
     serviceType: "Akıllı çiftlik: büyükbaş RFID, kamera ve görüntü işleme takip sistemi",
     audience: [
       "Süt sığırcılığı işletmeleri",
@@ -559,6 +562,7 @@ export const rfidAiSolutions: Solution[] = [
     relatedSectors: ["fabrika-ve-osb"],
     relatedTools: ["cctv-planlayici"],
     relatedRegions: ["manavgat", "kepez"],
+    relatedProducts: ["suru-yonetim-sistemi"],
     updatedAt: UPDATED,
   },
 
@@ -676,6 +680,7 @@ export const rfidAiSolutions: Solution[] = [
     relatedSectors: ["restoran-ve-kafe", "otel-ve-resort", "klinik-ve-ofis"],
     relatedTools: [],
     relatedRegions: ["muratpasa", "konyaalti", "alanya"],
+    relatedProducts: ["hotalyze"],
     updatedAt: UPDATED,
   },
 ];

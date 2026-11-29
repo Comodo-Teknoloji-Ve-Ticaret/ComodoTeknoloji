@@ -16,6 +16,8 @@ export type PortfolioItem = {
   demo?: boolean;
   /** Firmanın kendi markası/ürünü */
   own?: boolean;
+  /** Sitedeki ürün sayfası (/urunler/<slug>); varsa kart buraya bağlanır */
+  productSlug?: string;
 };
 
 export const portfolio: PortfolioItem[] = [
@@ -109,9 +111,36 @@ export const portfolio: PortfolioItem[] = [
     slug: "hotalyze",
     title: "Hotalyze",
     category: "Yazılım / SaaS",
-    description: "Otel yorumlarını yapay zekâyla duygu, departman ve platform bazında analiz ederek raporlayan analiz platformu.",
-    features: ["Duygu analizi", "Departman bazlı raporlar", "Platform karşılaştırması", "Zaman serisi"],
-    url: "https://hotalyze.com/",
+    description: "Otelin 9 platformdaki yorumlarını tek panelde toplayıp ortak 10'luk ölçekte raporlayan online itibar analizi platformu.",
+    features: ["9 yorum platformu", "Ortak puan ölçeği", "Cevapsız yorum takibi", "Dönem karşılaştırma"],
+    productSlug: "hotalyze",
+    own: true,
+  },
+  {
+    slug: "comodorfid",
+    title: "ComodoRFID",
+    category: "IoT",
+    description: "Otel demirbaş ve tekstilini UHF RFID ile oda oda sayan, zimmet, transfer ve kaybı raporlayan envanter sistemi.",
+    features: ["UHF RFID", "Oda sayımı", "Çamaşırhane transferi", "Android el terminali"],
+    productSlug: "comodorfid-otel-envanter",
+    own: true,
+  },
+  {
+    slug: "suru-yonetim",
+    title: "Sürü Yönetim Sistemi",
+    category: "Yazılım / SaaS",
+    description: "Hayvan kartı, aşı, üreme, süt, kantar ve ilaç stoğunu web, mobil, RFID ve kantar istasyonunda birleştiren sistem.",
+    features: ["RFID el terminali", "Kantar istasyonu", "Mobil uygulama", "12+ modül"],
+    productSlug: "suru-yonetim-sistemi",
+    own: true,
+  },
+  {
+    slug: "hks-paneli",
+    title: "HKS Yönetim Paneli",
+    category: "Yazılım / SaaS",
+    description: "Hal alım, satış ve sevk bildirimlerini Hal Kayıt Sistemi'ne tek panelden yapan çok firmalı platform.",
+    features: ["HKS entegrasyonu", "Künye bazlı stok", "Excel toplu bildirim", "ERP aktarımı"],
+    productSlug: "hks-yonetim-paneli",
     own: true,
   },
   {

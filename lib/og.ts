@@ -22,6 +22,7 @@ export function ogPages() {
     ["/", "Antalya'da Web Sitesi, Güvenlik Kamerası ve Yazılım"],
     ["/ucretsiz-kesif", "Ücretsiz Keşif ve Saha Denetimi"],
     ["/projeler", "Projeler: Web Sitesi, Yazılım ve Altyapı"],
+    ["/urunler", "Ürünlerimiz: ComodoRFID, Sürü Yönetimi, HKS Paneli, Hotalyze"],
     ["/bilgi-bankasi", "Bilgi Bankası: Web, Kamera ve Altyapı Rehberleri"],
     ["/bakim-ve-destek", "Bakım ve Destek: SLA Paketleri"],
     ["/hakkimizda", "Hakkımızda: Antalya Teknoloji ve Güvenlik Firması"],
@@ -33,7 +34,7 @@ export function ogPages() {
     ...sectors.map((s): [string, string] => [`/sektorler/${s.slug}`, s.h1]),
     ...regions.map((r): [string, string] => [`/bolgeler/${r.slug}`, r.h1]),
     ...tools.map((t): [string, string] => [`/araclar/${t.slug}`, t.name]),
-    ...products.map((p): [string, string] => [`/urunler/${p.slug}`, p.name]),
+    ...products.map((p): [string, string] => [`/urunler/${p.slug}`, p.h1 ?? p.name]),
     ...projects.map((p): [string, string] => [`/projeler/${p.slug}`, p.title]),
     ...getAllPosts().map((p): [string, string] => [`/bilgi-bankasi/${p.slug}`, p.title]),
   ];

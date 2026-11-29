@@ -1,0 +1,101 @@
+---
+title: "HKS Bildirimi Nasıl Yapılır? Hal Kayıt Sistemi Rehberi: Künye, Sıfat, Stok ve Toplu Bildirim"
+description: "Komisyoncu ve tüccarlar için Hal Kayıt Sistemi (HKS) rehberi: bildirim türleri, künye, sıfat, gelen-giden bildirim, sık hatalar ve bildirimleri hızlandıran HKS programları."
+date: "2026-11-29"
+updated: "2026-11-29"
+draft: false
+tags: ["HKS", "Hal Kayıt Sistemi", "hal bildirimi", "künye", "komisyoncu", "HKS programı"]
+sources: ["hks", "kanun-5957"]
+author:
+  name: "Comodo Teknoloji Mühendislik Ekibi"
+  jobTitle: "Yazılım Geliştirme Ekibi"
+  certifications: []
+  linkedin: ""
+  knowsAbout: ["Hal Kayıt Sistemi", "HKS entegrasyonu", "ERP entegrasyonu"]
+faqs:
+  - q: "HKS nedir?"
+    a: "HKS, Hal Kayıt Sistemi'dir. Sebze ve meyve ticaretinde yapılan alım, satım ve sevk işlemlerinin T.C. Ticaret Bakanlığı'na resmî olarak bildirildiği devlet sistemidir."
+  - q: "HKS'de künye nedir?"
+    a: "Künye, her bildirimde HKS'nin verdiği benzersiz numaradır. Malın kimliğidir ve sonraki satışlarda referans olarak kullanılır."
+  - q: "Gelen bildirim ile giden bildirim arasındaki fark nedir?"
+    a: "Gelen bildirim, başka bir firmanın size yaptığı bildirimdir ve stokunuzu oluşturur. Giden bildirim ise sizin başka bir firmaya yaptığınız satış veya sevk bildirimidir."
+  - q: "HKS'ye toplu bildirim yapılabilir mi?"
+    a: "HKS'nin web servislerini kullanan programlarla çok kalemli satışlar tek seferde gönderilebilir. HKS Yönetim Paneli'nde Excel şablonuyla yüzlerce satır toplu yüklenebilir."
+  - q: "HKS bildirimleri muhasebe programına aktarılabilir mi?"
+    a: "Evet. HKS Yönetim Paneli gibi programlar tamamlanan bildirimleri Logo, Netsis, Mikro gibi muhasebe ve ERP yazılımlarına fatura olarak aktarabilir."
+---
+
+**HKS bildirimi**, sebze ve meyve halinde yapılan alım, satım ve sevk işlemlerinin T.C. Ticaret Bakanlığı'nın resmî **Hal Kayıt Sistemi**'ne (HKS) kaydedilmesidir. Her bildirimde HKS bir **künye** numarası verir ve bu numara malın sonraki satışlarında kimliği olarak kullanılır. Bu rehber; komisyoncu, tüccar ve üreticilerin HKS'de en çok karşılaştığı kavramları, bildirim akışını, sık yapılan hataları ve bildirim yükünü azaltan yöntemleri anlatır.
+
+> Bu yazı teknik bir rehberdir, hukuki veya mali görüş değildir. Yükümlülüklerinizin güncel hâlini Ticaret Bakanlığı duyurularından ve mali müşavirinizden doğrulayın.
+
+## HKS'de bilinmesi gereken temel terimler nelerdir?
+
+**HKS'yi doğru kullanmak için künye, sıfat, gelen-giden bildirim, sevk ve rüsum kavramlarının bilinmesi gerekir.**
+
+| Terim | Anlamı |
+| --- | --- |
+| HKS | Hal Kayıt Sistemi; sebze-meyve ticaretinin Ticaret Bakanlığı'na bildirildiği devlet sistemi |
+| Bildirim | Bir malın alımı, satışı veya sevkinin HKS'ye resmî olarak kaydedilmesi |
+| Künye | Her bildirimde HKS'nin verdiği benzersiz numara; malın kimliği |
+| Gelen bildirim | Başka firmanın size yaptığı bildirim; stokunuzu oluşturur |
+| Giden bildirim | Sizin başka firmaya yaptığınız satış/sevk bildirimi |
+| Sıfat | Firmanın HKS'deki rolü: komisyoncu, tüccar, üretici, market vb. |
+| Sevk | Malın araçla taşınması; araç plakası ve gidecek yer bilgisi gerekir |
+| Rüsum | Hal içinde yapılan satışlardan alınan belediye payı |
+
+## HKS'de bir malın yolculuğu nasıl ilerler?
+
+**Mal gelir, satılır, HKS'ye bildirilir, sevk edilir ve faturalanır; her adım bir öncekinin künyesine dayanır.**
+
+1. **Mal gelir:** Üretici veya başka bir firma size bildirim yapar; bu "gelen bildirim" stokunuz olur.
+2. **Satış yapılır:** Stoktan ürün seçilir; alıcı, miktar ve fiyat girilir.
+3. **HKS'ye bildirilir:** Satış resmî olarak gönderilir; HKS yeni bir künye numarası verir.
+4. **Sevk edilir:** Mal araç plakasıyla alıcıya gider; kayıt "giden bildirim" olarak görünür.
+5. **Faturalanır:** Tamamlanan kayıt muhasebe veya ERP yazılımına fatura olarak aktarılır.
+
+## HKS bildiriminde en sık yapılan hatalar nelerdir?
+
+**En sık hatalar; yanlış sıfat seçimi, alıcının TC veya vergi numarasının hatalı girilmesi, ürün-birim uyumsuzluğu, stokta olmayan künyeden satış yapılması ve araç plakasının eksik yazılmasıdır.**
+
+- Aynı alıcı için her seferinde bilgilerin elle yazılması ve yazım hataları
+- Elde kalan miktarın künye bazında takip edilmemesi
+- Çok kalemli satışlarda kalemlerin tek tek girilmesi sırasında atlama
+- Firmada kimin hangi bildirimi yaptığının bilinmemesi
+- Başarısız bildirimin fark edilmemesi
+
+Bu hataların çoğu, bilginin bir kez kaydedilip tekrar kullanılmasıyla ve sistemin ürün, birim, sıfat, il-ilçe listelerinin HKS'den doğrudan alınmasıyla önlenebilir.
+
+## HKS ekranından elle bildirim ile HKS programı arasındaki fark nedir?
+
+**HKS'nin web servislerini kullanan bir program, aynı resmî bildirimi yapar; farkı veri girişini, stok takibini ve ekip kontrolünü otomatikleştirmesidir.**
+
+| Konu | Elle bildirim | HKS programı (örnek: HKS Yönetim Paneli) |
+| --- | --- | --- |
+| Alıcı / araç bilgisi | Her seferinde yazılır | Rehberden tek tıkla |
+| Çok kalemli satış | Kalem kalem | Sepet ve Excel ile toplu |
+| Stok | Künyeler elle izlenir | Gelen bildirimlerden otomatik |
+| Ekip | Ortak hesap | Kullanıcı ve rol bazlı |
+| İşlem geçmişi | Belirsiz | Kullanıcı, zaman, sonuç ve hata mesajıyla |
+| Muhasebe | Elle aktarım | ERP'ye tekli veya toplu aktarım |
+
+## HKS programı seçerken nelere dikkat edilmeli?
+
+**HKS şifrelerinin şifreli saklanması, ekip için ayrı kullanıcı ve yetki, toplu bildirim, künye bazlı stok, işlem kaydı ve muhasebe aktarımı en önemli ölçütlerdir.**
+
+- **Güvenlik:** HKS kullanıcı adı ve şifreleri veri tabanında şifreli tutulmalı, ekranda açık gösterilmemelidir.
+- **Yetki:** Her çalışan kendi hesabıyla çalışmalı; ayrılan çalışanın hesabı pasifleştirilebilmelidir.
+- **Toplu işlem:** Çok kalemli satış ve Excel ile toplu yükleme desteklenmelidir.
+- **Denetim kaydı:** Her bildirimin kim tarafından, ne zaman yapıldığı ve sonucu görülebilmelidir.
+- **Muhasebe:** Kullandığınız muhasebe yazılımına (Logo, Netsis, Mikro vb.) aktarım olmalıdır.
+- **Mobil:** Hal içinde telefon veya tabletten işlem yapılabilmelidir.
+
+## HKS bildirim yükü nasıl azaltılır?
+
+**Sık çalışılan alıcı, üretici ve araçları bir kez kaydedip bildirimlerde listeden seçmek, stoku gelen bildirimlerden otomatik oluşturmak ve çok kalemli satışları toplu göndermek bildirim süresini belirgin biçimde kısaltır.**
+
+Bu işleri tek ekranda yapan [HKS Yönetim Paneli](/urunler/hks-yonetim-paneli), çok firmalı yapısı sayesinde komisyoncu birlikleri ve birden fazla firmayı yöneten muhasebe büroları tarafından da kullanılabilir. Ürün sayfasındaki amortisman hesaplayıcıyla, bildirim için harcadığınız saatlerin maliyetini kendi rakamlarınızla hesaplayabilirsiniz.
+
+## Sonuç
+
+**HKS bildirimi zorunlu bir iş akışıdır; doğru araçla günlük rutinin hızlı, hatasız ve izlenebilir bir parçasına dönüşür.** [HKS Yönetim Paneli](/urunler/hks-yonetim-paneli) sayfasını inceleyebilir, kendi HKS hesabınızla [demo talep edebilir](/ucretsiz-kesif?urun=hks-yonetim-paneli) veya özel entegrasyon ihtiyaçlarınız için [yazılım geliştirme](/cozumler/yazilim) hizmetimize göz atabilirsiniz.

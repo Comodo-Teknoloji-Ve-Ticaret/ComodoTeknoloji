@@ -1,3 +1,4 @@
+import { publishedProducts } from "@/data/products";
 import { solutions } from "@/data/solutions";
 import { sectors } from "@/data/sectors";
 
@@ -26,6 +27,13 @@ export const mainNav = [
     label: "Çözümler",
     href: "/cozumler/web-tasarim",
     children: solutions.map((s) => ({ label: s.name, href: `/cozumler/${s.slug}`, description: s.excerpt })),
+  },
+  {
+    label: "Ürünler",
+    href: "/urunler",
+    children: publishedProducts()
+      .filter((p) => p.brand === "Comodo Teknoloji")
+      .map((p) => ({ label: p.shortName ?? p.name, href: `/urunler/${p.slug}`, description: p.excerpt ?? p.oneLiner })),
   },
   {
     label: "Sektörler",

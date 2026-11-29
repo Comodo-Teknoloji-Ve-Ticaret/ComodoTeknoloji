@@ -89,7 +89,15 @@ export function buildLlmsFullTxt() {
   }
 
   for (const p of publishedProducts()) {
-    parts.push(`---\n\n## ${p.name}\n\nKaynak: ${absoluteUrl(`/urunler/${p.slug}`)}\n\n${p.oneLiner}\n\n${table(p.features)}\n${table(p.comparison)}\n${faqs(p.faqs)}\n`);
+    parts.push(`---\n\n## ${p.h1 ?? p.name}\n\nKaynak: ${absoluteUrl(`/urunler/${p.slug}`)} · Son güncelleme: ${p.updatedAt}\n\n${p.oneLiner}\n`);
+    if (p.beforeAfter)
+      parts.push(`### Öncesi ve sonrası\n\n**Bugün:**\n${p.beforeAfter.before.map((b) => `- ${b}`).join("\n")}\n\n**${p.shortName ?? p.name} ile:**\n${p.beforeAfter.after.map((a) => `- ${a}`).join("\n")}\n`);
+    if (p.benefits) parts.push(`### Kazanımlar\n\n${p.benefits.map((b) => `- **${b.title}:** ${b.text}`).join("\n")}\n`);
+    if (p.modules) parts.push(`### Modüller\n\n${p.modules.map((m) => `- **${m.title}:** ${m.text} (${m.items.join(", ")})`).join("\n")}\n`);
+    for (const q of p.sections ?? []) {
+      parts.push(`### ${q.h2}\n\n${q.answer}${q.body ? `\n\n${q.body}` : ""}${q.bullets ? `\n\n${q.bullets.map((b) => `- ${b}`).join("\n")}` : ""}${q.table ? `\n\n${table(q.table)}` : ""}\n`);
+    }
+    parts.push(`${table(p.features)}\n${table(p.comparison)}\n### Sık sorulan sorular\n\n${faqs(p.faqs)}\n`);
   }
 
   for (const p of publishedProjects()) {

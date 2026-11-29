@@ -30,7 +30,7 @@ export function Header() {
         <Logo />
 
         <nav aria-label="Ana menü" className="hidden lg:block">
-          <ul className="flex items-center gap-1">
+          <ul className="flex items-center gap-0 xl:gap-1">
             {mainNav.map((item) => {
               const active = pathname.startsWith(item.href.split("/").slice(0, 2).join("/")) && item.href !== "/";
               return (
@@ -39,7 +39,7 @@ export function Header() {
                     href={item.href}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "flex items-center gap-1 whitespace-nowrap rounded-lg px-3 py-2 text-[0.92rem] font-medium transition-colors hover:text-fg",
+                      "flex items-center gap-1 whitespace-nowrap rounded-lg px-2 py-2 text-[0.9rem] xl:px-3 xl:text-[0.92rem] font-medium transition-colors hover:text-fg",
                       active ? "text-fg" : "text-muted",
                     )}
                   >

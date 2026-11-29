@@ -507,7 +507,7 @@ const infraSolutions: Solution[] = [
     icon: "code",
     excerpt: "Özel yazılım, mobil uygulama, yapay zekâ ve IoT çözümleri; PMS, PTS ve ERP entegrasyonları.",
     definition:
-      "Özel yazılım geliştirme; işletmenin iş süreçlerine birebir uyan web uygulamaları, mobil uygulamalar, raporlama panelleri ve sistem entegrasyonlarının tasarlanıp geliştirilmesidir. Antalya'da otel yorumlarını yapay zekâyla analiz eden platformdan uzaktan sayaç okuma sistemine kadar işletmelere özel yazılımlar geliştiriyor, mevcut PMS, PTS, kamera ve ERP sistemlerini birbirine bağlıyoruz.",
+      "Özel yazılım geliştirme; işletmenin iş süreçlerine birebir uyan web uygulamaları, mobil uygulamalar, raporlama panelleri ve sistem entegrasyonlarının tasarlanıp geliştirilmesidir. Otel RFID envanter sisteminden sürü yönetimine, HKS bildirim panelinden otel itibar analizine kadar kendi ürünlerimizi geliştiriyor, mevcut PMS, PTS, kamera ve ERP sistemlerini birbirine bağlıyoruz.",
     serviceType: "Özel yazılım geliştirme, mobil uygulama ve sistem entegrasyonu",
     audience: ["Oteller ve otel zincirleri", "Site ve AVM yönetimleri", "Fabrikalar", "Çok şubeli işletmeler"],
     problems: [
@@ -533,7 +533,10 @@ const infraSolutions: Solution[] = [
         answer:
           "Turizm ve enerji alanlarında yapay zekâ destekli analiz platformları, IoT tabanlı ölçüm sistemleri ve iş zekâsı raporlamalı anket sistemleri geliştirdik; RFID ve görüntü işleme projeleri için de özel takip yazılımları geliştiriyoruz.",
         bullets: [
-          "Hotalyze: otel yorumlarını yapay zekâyla duygu ve departman bazında analiz eden platform (hotalyze.com)",
+          "Hotalyze: otelin 9 platformdaki yorumlarını tek panelde, ortak 10'luk ölçekte raporlayan itibar analizi platformu",
+          "ComodoRFID: otel demirbaş ve tekstilini UHF RFID ile oda oda sayan envanter sistemi",
+          "Sürü Yönetim Sistemi: web, mobil, RFID el terminali ve kantar istasyonuyla büyükbaş işletme yönetimi",
+          "HKS Yönetim Paneli: hal alım, satış ve sevk bildirimlerini Hal Kayıt Sistemi'ne tek panelden yapan platform",
           "Uzaktan elektrik sayacı okuma: IoT tabanlı tüketim izleme sistemi",
           "Enerji ve karbon ayak izi hesaplama: otel ve işletmeler için misafir başına tüketim raporlaması",
           "Müşteri anket sistemi: iş zekâsı (BI) raporlamalı memnuniyet analizi",
@@ -578,6 +581,7 @@ const infraSolutions: Solution[] = [
     relatedSectors: ["otel-ve-resort", "avm-ve-site-yonetimi"],
     relatedTools: [],
     relatedRegions: ["muratpasa"],
+    relatedProducts: ["comodorfid-otel-envanter", "suru-yonetim-sistemi", "hks-yonetim-paneli", "hotalyze"],
     updatedAt: UPDATED,
   },
 ];

@@ -115,7 +115,12 @@ export function productSchema(p: Product): Thing {
     description: p.oneLiner,
     url,
     brand: { "@type": "Brand", name: p.brand },
-    ...(p.kind === "SoftwareApplication" ? { applicationCategory: "SecurityApplication", operatingSystem: p.operatingSystem } : { category: p.category }),
+    ...(p.kind === "SoftwareApplication"
+      ? { applicationCategory: p.applicationCategory ?? "BusinessApplication", operatingSystem: p.operatingSystem }
+      : { category: p.category }),
+    ...(p.modules?.length ? { featureList: p.modules.map((m) => `${m.title}: ${m.text}`) } : {}),
+    ...(p.audience.length ? { audience: { "@type": "BusinessAudience", audienceType: p.audience.join(", ") } } : {}),
+    provider: { "@id": BUSINESS_ID },
     ...(offers ? { offers } : {}),
     // aggregateRating yalnızca gerçek yorumlar varsa eklenmelidir.
   };

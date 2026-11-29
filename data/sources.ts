@@ -180,6 +180,17 @@ export const sources = {
     publisher: "Tarım ve Orman Bakanlığı",
     url: "https://www.tarimorman.gov.tr/",
   },
+  // Hal Kayıt Sistemi
+  hks: {
+    title: "Hal Kayıt Sistemi (HKS)",
+    publisher: "T.C. Ticaret Bakanlığı",
+    url: "https://hks.hal.gov.tr",
+  },
+  "kanun-5957": {
+    title: "5957 sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanun",
+    publisher: "Mevzuat Bilgi Sistemi (T.C. Cumhurbaşkanlığı)",
+    year: "2010",
+  },
   // İçerik ve görsel SEO
   "google-helpful-content": {
     title: "Kullanıcı odaklı, faydalı ve güvenilir içerikler oluşturma",

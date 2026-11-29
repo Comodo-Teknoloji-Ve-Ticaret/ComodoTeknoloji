@@ -13,6 +13,7 @@ import { Faq } from "@/components/sections/Faq";
 import { LogoMarquee } from "@/components/sections/LogoMarquee";
 import { PageHero } from "@/components/sections/PageHero";
 import { Portfolio } from "@/components/sections/Portfolio";
+import { ProductCallout } from "@/components/sections/ProductCallout";
 import { Process } from "@/components/sections/Process";
 import { QaSections } from "@/components/sections/QaSections";
 import { RelatedLinks } from "@/components/sections/RelatedLinks";
@@ -94,6 +95,8 @@ export default async function SolutionPage({ params }: Props) {
           )}
         </div>
       </PageHero>
+
+      <ProductCallout slugs={s.relatedProducts} />
 
       {/* Kimin için + hangi sorunu çözer */}
       <section aria-labelledby="kimin-icin" className="container-page grid gap-12 py-20 lg:grid-cols-[1fr_1.6fr]">

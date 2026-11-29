@@ -1,5 +1,6 @@
-import { ArrowUpRight, BarChart3, BrainCircuit, Cpu, Leaf } from "lucide-react";
+import { ArrowUpRight, BarChart3, BrainCircuit, Cpu, Leaf, Nfc, PawPrint, ShoppingBasket } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { asset } from "@/lib/base-path";
 import { Stagger, StaggerItem } from "@/components/motion/Reveal";
 import { SectionHeading } from "@/components/sections/SectionHeading";
@@ -7,6 +8,9 @@ import { portfolio, type PortfolioItem } from "@/data/portfolio";
 
 const softwareIcons: Record<string, typeof Cpu> = {
   hotalyze: BrainCircuit,
+  comodorfid: Nfc,
+  "suru-yonetim": PawPrint,
+  "hks-paneli": ShoppingBasket,
   "uzaktan-sayac-okuma": Cpu,
   "enerji-karbon-hesaplama": Leaf,
   "musteri-anket-sistemi": BarChart3,
@@ -96,7 +100,11 @@ export function Portfolio({
               );
               return (
                 <StaggerItem as="li" key={p.slug}>
-                  {p.url ? (
+                  {p.productSlug ? (
+                    <Link href={`/urunler/${p.productSlug}`} className="block h-full rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-primary/60">
+                      {body}
+                    </Link>
+                  ) : p.url ? (
                     <a href={p.url} target="_blank" rel="noopener noreferrer" className="block h-full rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-primary/60">
                       {body}
                     </a>
