@@ -231,7 +231,7 @@ Hikvision, Dahua ve Hanwha başta olmak üzere projeye uygun markaları öneriyo
 
 Kaynak: https://comodoteknoloji.com/cozumler/yazilim · Son güncelleme: 2026-10-24
 
-Özel yazılım geliştirme; işletmenin iş süreçlerine birebir uyan web uygulamaları, mobil uygulamalar, raporlama panelleri ve sistem entegrasyonlarının tasarlanıp geliştirilmesidir. Antalya'da otel yorumlarını yapay zekâyla analiz eden platformdan uzaktan sayaç okuma sistemine kadar işletmelere özel yazılımlar geliştiriyor, mevcut PMS, PTS, kamera ve ERP sistemlerini birbirine bağlıyoruz.
+Özel yazılım geliştirme; işletmenin iş süreçlerine birebir uyan web uygulamaları, mobil uygulamalar, raporlama panelleri ve sistem entegrasyonlarının tasarlanıp geliştirilmesidir. Otel RFID envanter sisteminden sürü yönetimine, HKS bildirim panelinden otel itibar analizine kadar kendi ürünlerimizi geliştiriyor, mevcut PMS, PTS, kamera ve ERP sistemlerini birbirine bağlıyoruz.
 
 ### Kimin için?
 
@@ -260,7 +260,10 @@ API, veri tabanı veya dosya aktarımı sunan hemen her sistem entegre edilebili
 
 Turizm ve enerji alanlarında yapay zekâ destekli analiz platformları, IoT tabanlı ölçüm sistemleri ve iş zekâsı raporlamalı anket sistemleri geliştirdik; RFID ve görüntü işleme projeleri için de özel takip yazılımları geliştiriyoruz.
 
-- Hotalyze: otel yorumlarını yapay zekâyla duygu ve departman bazında analiz eden platform (hotalyze.com)
+- Hotalyze: otelin 9 platformdaki yorumlarını tek panelde, ortak 10'luk ölçekte raporlayan itibar analizi platformu
+- ComodoRFID: otel demirbaş ve tekstilini UHF RFID ile oda oda sayan envanter sistemi
+- Sürü Yönetim Sistemi: web, mobil, RFID el terminali ve kantar istasyonuyla büyükbaş işletme yönetimi
+- HKS Yönetim Paneli: hal alım, satış ve sevk bildirimlerini Hal Kayıt Sistemi'ne tek panelden yapan platform
 - Uzaktan elektrik sayacı okuma: IoT tabanlı tüketim izleme sistemi
 - Enerji ve karbon ayak izi hesaplama: otel ve işletmeler için misafir başına tüketim raporlaması
 - Müşteri anket sistemi: iş zekâsı (BI) raporlamalı memnuniyet analizi
@@ -790,7 +793,7 @@ Teslim edilen içeriklerin işletmeniz tarafından kullanım hakları ve kapsam�
 
 Kaynak: https://comodoteknoloji.com/cozumler/otel-rfid · Son güncelleme: 2026-11-23
 
-Otel RFID çözümleri; havuz ve plaj havlusu, çarşaf, nevresim, personel üniforması ve demirbaşların RFID etiketlerle otomatik sayılması, personel ve misafir kartlı geçişlerinin yönetilmesi ve bu verilerin PMS ile ilişkilendirilmesidir. Antalya'daki otel ve resortlar için kat, havuz, çamaşırhane ve depo noktalarında okuma altyapısı, yazılım ve raporlama kuruyoruz.
+Otel RFID çözümleri; havuz ve plaj havlusu, çarşaf, nevresim, personel üniforması ve demirbaşların RFID etiketlerle otomatik sayılması, personel ve misafir kartlı geçişlerinin yönetilmesi ve bu verilerin PMS ile ilişkilendirilmesidir. Kendi geliştirdiğimiz ComodoRFID ile Antalya'daki otel ve resortlarda oda oda sayım, zimmet, çamaşırhane transferi ve kayıp raporunu tek panelde topluyoruz.
 
 ### Kimin için?
 
@@ -995,7 +998,7 @@ Etiket ömrü modele ve yıkama koşullarına bağlıdır; üretici dokümanınd
 
 Kaynak: https://comodoteknoloji.com/cozumler/buyukbas-hayvan-takip · Son güncelleme: 2026-11-23
 
-Büyükbaş takip sistemi; ineklerin RFID kulak küpesi veya boyun tasmasıyla tanımlanması, ahır ve padok kameralarının görüntü işlemeyle analiz edilmesi ve hareketlilik, yemlik-suluk ziyareti, doğum yaklaşması gibi davranış değişikliklerinin sürü yönetim panelinde izlenmesidir. Antalya ve çevresindeki çiftliklere kamera, RFID, network ve yazılımı birlikte kuruyoruz.
+Büyükbaş takip sistemi; ineklerin RFID kulak küpesi veya boyun tasmasıyla tanımlanması, ahır ve padok kameralarının görüntü işlemeyle analiz edilmesi ve hareketlilik, yemlik-suluk ziyareti, doğum yaklaşması gibi davranış değişikliklerinin sürü yönetim panelinde izlenmesidir. Kendi geliştirdiğimiz Sürü Yönetim Sistemi'ni; RFID el terminali, kantar istasyonu, kamera ve network altyapısıyla birlikte çiftliklere kuruyoruz.
 
 ### Kimin için?
 
@@ -2018,6 +2021,552 @@ Evet. Ofisimiz Muratpaşa Kızılsaray Mahallesi Şarampol Caddesi üzerinde yer
 
 ---
 
+## ComodoRFID: Otel Demirbaş ve Tekstil Takibinde Saatler Süren Sayımı Dakikalara İndirin
+
+Kaynak: https://comodoteknoloji.com/urunler/comodorfid-otel-envanter · Son güncelleme: 2026-11-29
+
+ComodoRFID; otellerin demirbaş ve tekstil envanterini UHF RFID etiketlerle izleyen, oda oda sayım yapan, zimmet ve çamaşırhane transferlerini kaydeden ve kaybolan ürünü raporlayan web ve Android tabanlı envanter sistemidir. Saatler süren elle sayımı dakikalara indirir; her hareketi kullanıcı ve saat bilgisiyle kayıt altına alır.
+
+### Öncesi ve sonrası
+
+**Bugün:**
+- Havlu ve nevresimler kat görevlisi tarafından tek tek sayılıyor, sonuçlar kâğıda yazılıyor.
+- Çamaşırhaneye giden ile geri gelen ürün arasındaki fark bilinmiyor.
+- Odadan kaybolan demirbaşın ne zaman ve kimde kaybolduğu tespit edilemiyor.
+- Yıllık envanter sayımı günler sürüyor, operasyonu durduruyor.
+
+**ComodoRFID ile:**
+- El terminali odaya girince yüzlerce etiketi aynı anda okur; sayım saniyeler sürer.
+- Her oda için hedef stok tanımlanır; eksik ve fazla anında görünür.
+- Çamaşırhane, depo ve oda arası her hareket transfer paketi ve irsaliyeyle kayıt altında.
+- Her işlem kullanıcı, saat ve konum bilgisiyle loglanır; kayıp sorumsuz kalmaz.
+
+### Kazanımlar
+
+- **İş gücü tasarrufu:** Kat görevlilerinin ve depo ekibinin sayıma harcadığı saatler, misafir hizmetine geri döner.
+- **Kayıp ve fire kontrolü:** Eksik ürün oda, kat ve tarih bazında görünür; kaybın nerede oluştuğu bilinir, önlem alınabilir.
+- **Çamaşırhane mutabakatı:** Giden ve dönen tekstil parça bazında eşleşir; dış çamaşırhaneyle tartışma yerini veriye bırakır.
+- **Doğru satın alma:** Gerçek stok ve arıza (lekeli, yırtık) verisiyle yenileme alımı tahmine değil ihtiyaca göre yapılır.
+- **Denetime hazır envanter:** Demirbaş geçmişi, zimmet ve sayım kayıtları tek tıkla raporlanır, Excel'e aktarılır.
+- **Sezon öncesi hızlı hazırlık:** Açılış öncesi tüm odaların içerik kontrolü günler yerine kısa sürede tamamlanır.
+
+### Modüller
+
+- **RFID etiketli demirbaş:** Her ürüne benzersiz EPC kodu; stok kartı, grup, cins ve birimle eşleşir. (Excel'den toplu aktarım, Stok kartı ve grup yapısı, Etiket geçmişi)
+- **Oda içeriği ve zimmet:** Hangi odada ne olması gerektiği tanımlanır; ürünler odaya, departmana veya personele zimmetlenir. (Oda stok hedefi, Departman zimmeti, Personel zimmeti)
+- **Hızlı sayım:** Oda, kat veya lokasyon bazında sayım; okunan etiketler hedefle karşılaştırılır. (Eksik / fazla anında, Sayım geçmişi, Kat ofisi ve depo sayımı)
+- **Transfer ve irsaliye:** Çamaşırhane, depo ve tedarikçi arası transfer paketleri; cari ve irsaliye kayıtları aynı ekranda. (Transfer paketi, İrsaliye, Cari firma)
+- **Arıza ve durum takibi:** Lekeli, yırtık, bozuk ürünler işaretlenir; demirbaş durumu ve geçmişi tek tıkla görülür. (Arıza kaydı, Demirbaş durumu, İşlem hareketi)
+- **Etiket yazıcı entegrasyonu:** Yazıcı şablonları panelden yönetilir; RFID etiket hem basılır hem kodlanır. (Zebra desteği, Şablon yönetimi, Etiket kodlama)
+
+### Otelde RFID envanter sayımı ne kadar sürer?
+
+ComodoRFID ile standart bir otel odasının tüm tekstil ve demirbaşı, el terminaliyle odaya girildiğinde yaklaşık 40 saniyede okunabilir; tek okutmada 200'den fazla etiket aynı anda okunabilir.
+
+Bu süreler ürün testlerimizdeki tipik değerlerdir; okuyucu modeli, etiket tipi ve oda yerleşimine göre değişir. Kendi otelinizdeki gerçek süreyi kat pilotunda birlikte ölçüyoruz.
+
+### ComodoRFID yatırımı kendini nasıl amorti eder?
+
+ComodoRFID'in geri dönüşü üç kalemden gelir: sayım ve mutabakat için harcanan iş gücünün azalması, kaybolan tekstil ve demirbaşın düşmesi ve gerçek stok verisiyle gereksiz satın almanın önlenmesi.
+
+- İş gücü: aylık sayım saati × saatlik maliyet × azalma oranı
+- Kayıp: aylık kaybolan ürün değeri × azalma oranı
+- Satın alma: gerçek stok ve arıza verisiyle yenileme planı
+- Geri dönüş süresi = toplam yatırım ÷ aylık net kazanç
+
+### ComodoRFID genel bir stok programından farkı nedir?
+
+ComodoRFID otel operasyonu için tasarlanmıştır: odalar, katlar, çamaşırhane ve departmanlar sistemin temel kavramlarıdır; genel stok programlarında olmayan oda hedef stoku, oda zimmeti ve çamaşırhane transfer paketi hazır gelir.
+
+ComodoRFID teknik özellikleri
+
+| Özellik | Açıklama |
+| --- | --- |
+| RFID teknolojisi | UHF, 865–868 MHz (Avrupa/Türkiye bandı), EPC Gen2 etiketler |
+| Etiket tipleri | Tekstil için yıkanabilir, demirbaş için yapışkan UHF etiket |
+| Platform | Web yönetim paneli + Android RFID el terminali |
+| Çevrimdışı çalışma | El terminali internet beklemeden okur, sayar ve kaydeder; veriler panelle eşleşir |
+| Etiket yazıcı | Zebra etiket yazıcı desteği; şablon ve ayarlar panelden |
+| Yetki ve kayıt | Kullanıcı ve rol bazlı yetki; her işlem kullanıcı ve saat bilgisiyle loglanır |
+| Veri aktarımı | Excel'den toplu içe aktarım, raporların Excel'e aktarımı |
+
+Otel envanter yöntemlerinin karşılaştırması
+
+| Özellik | Elle sayım + kâğıt | Barkodlu stok programı | ComodoRFID |
+| --- | --- | --- | --- |
+| Oda sayım yöntemi | Tek tek, gözle | Tek tek okutma | Tek okutmada toplu |
+| Oda hedef stoku ve eksik/fazla | Yok | Genellikle yok | Var, anında |
+| Çamaşırhane transferi | Kâğıt | Kısmi | Transfer paketi + irsaliye |
+| Kayıp ürünü bulma | Yok | Yok | RSSI ile yaklaşarak arama |
+| İşlem kaydı | Yok | Kısmi | Kullanıcı + saat + konum |
+| Otele özgü kavramlar | — | Genel stok | Oda, kat, departman, çamaşırhane |
+
+### Sık sorulan sorular
+
+**ComodoRFID'i önce denemek mümkün mü?**
+Evet. Kendi otelinizde bir katı etiketleyip ilk sayımı birlikte yapıyoruz; farkı kendi verinizle görüyorsunuz.
+
+**Etiketler yıkamaya dayanıyor mu?**
+Tekstil için çamaşırhane proseslerine uygun yıkanabilir UHF etiketler kullanılır; etiket modeli sizin yıkama koşullarınıza göre seçilir.
+
+**Komşu odanın ürünleri de okunmaz mı?**
+El terminalinin okuma gücü ayarlanabilir; sayım sırasında komşu odadan okuma engellenir.
+
+**İnternet olmayan katlarda çalışır mı?**
+Evet. El terminali internet beklemeden okur, sayar ve kaydeder; bağlantı geldiğinde veriler panelle eşleşir.
+
+**Mevcut demirbaş listemizi aktarabilir miyiz?**
+Evet. Excel'deki demirbaş listeniz toplu olarak aktarılır; etiketleme bu liste üzerinden yapılır.
+
+**Dış çamaşırhaneyle çalışıyoruz, yine de faydalı mı?**
+Evet. Transfer paketleri ve irsaliyelerle giden ve dönen ürün parça bazında kaydedilir; mutabakat veriye dayanır.
+
+**Kurulum sezonu aksatır mı?**
+Kurulum kat kat ilerler; sezon dışında veya düşük dolulukta planlanması önerilir.
+
+---
+
+## Sürü Yönetim Sistemi: RFID, Kantar ve Mobil Uygulamayla Sürünüzün Tamamı Tek Ekranda
+
+Kaynak: https://comodoteknoloji.com/urunler/suru-yonetim-sistemi · Son güncelleme: 2026-11-29
+
+Comodo Sürü Yönetim Sistemi; hayvan kartından sağlık kayıtlarına, tohumlamadan süt verimine, kantardan ilaç stoğuna kadar büyükbaş işletmesinin tüm süreçlerini tek platformda toplayan, web paneli, iOS/Android uygulaması, RFID el terminali ve kantar istasyonuyla sahada ve ofiste aynı anda çalışan sürü yönetim programıdır.
+
+### Öncesi ve sonrası
+
+**Bugün:**
+- Aşı, tedavi ve tohumlama kayıtları defter, Excel ve not kâğıtlarına dağılmış.
+- Doğum, kuruya ayırma ve gebelik kontrol tarihleri elle hesaplanıyor.
+- İlaç arınma süresindeki hayvanlar akılda tutulmaya çalışılıyor.
+- Kantar tartımları ayrı fişlerde, hayvan kartına işlenmiyor.
+- Aşı ve ilaç stoğunun hangi hayvana gittiği bilinmiyor.
+
+**Sürü Yönetim Sistemi ile:**
+- Küpe okutulunca hayvan kartı açılır; tüm geçmiş tek ekranda.
+- Tahmini doğum, kuruya ayırma ve gebelik kontrol tarihleri tohumlama kaydından otomatik çıkar.
+- Arınma bitiş tarihi ilaca göre hesaplanır; süre dolana kadar hayvan işaretli kalır.
+- Kantar tartımları fotoğrafıyla hayvan kartına işlenir, gelişim eğrisi çıkar.
+- Aşı veya tedavi kaydedildiğinde ilaç stoktan otomatik düşer.
+
+### Kazanımlar
+
+- **Kaçan takvim kalmaz:** Yaklaşan doğum, gecikmiş aşı ve gebelik kontrolü önem sırasıyla tek listede; mobil bildirimle telefonunuzda.
+- **Süt verimi kontrolü:** Hayvan ve sürü bazında verim; ani düşüşler "dikkat" ve "kritik" olarak işaretlenir.
+- **Arınma süresi güvencesi:** Tedavide kullanılan ilaca göre süt ve et arınma bitiş tarihi hesaplanır; riskli satış önlenir.
+- **İlaç ve aşı stoğu kontrolü:** Her çıkışın hangi hayvana gittiği belli; kritik stok seviyesinde uyarı.
+- **Sahada hız:** RFID el terminaliyle küpeyi okutun, aşı ve tedaviyi sahadan girin; toplu işlemlerle onlarca hayvan tek seferde.
+- **Yönetime net rapor:** Sürü dağılımı, döl verimi göstergeleri, süt, sağlık ve çıkış raporları; tek tıkla Excel.
+
+### Modüller
+
+- **Hayvan Kartı:** Her hayvanın dijital kimliği; küpe, RFID ve tüm geçmiş tek kartta. (Küpe no, RFID, ırk, doğum, ana/baba, Soy ağacı, Sürü / grup / padok, Fotoğraf ve not)
+- **Sağlık & Tedavi:** Teşhis ve tedavi süreçleri; kullanılan ilaç stoktan otomatik düşer. (Veteriner notları, Süt / et arınma süresi, Arınma uyarısı, Toplu tedavi)
+- **Aşı Takibi:** Aşı programları, yapılan aşılar ve hatırlatmalar. (Tekli ve toplu aşılama, Doz ve parti (lot), Stoktan otomatik düşüm, Gecikme uyarısı)
+- **Üreme Yönetimi:** Kızgınlıktan doğuma kadar tüm üreme döngüsü, durum geçişleri otomatik. (Kızgınlık ve tohumlama, Gebelik kontrolü, Tahmini doğum ve kuruya ayırma, Doğumla yavru kartı)
+- **Süt Üretimi:** Hayvan ve sürü bazında verim; sağım sistemi verileriyle analiz. (Günlük / seans verim, Laktasyon trendi, Ani düşüş uyarısı, Yağ, protein parametreleri)
+- **Tartım & Gelişim:** Kantar tartımları hayvan kartına işlenir, gelişim eğrisi çıkar. (Canlı ağırlık geçmişi, Günlük ağırlık artışı, Vücut kondisyon skoru, Fotoğraflı tartım)
+- **Stok & Depo:** İlaç, aşı ve sarf malzemesi hareket defteri. (Giriş / çıkış, Kritik stok uyarısı, İptalde stok iadesi, Sahada hızlı kullanım)
+- **Sürüden Çıkış:** Satış, kesim ve ölüm kayıtları; hayvan silinmez, gerekçesiyle arşivlenir. (Çıkış nedenleri, Ağırlık, alıcı, fiyat, Çıkış istatistikleri, Geçmişe tam erişim)
+- **Buzağı Besleme:** Otomatik buzağı besleme makinelerinden tüketim ve ziyaret verisi. (Günlük süt / mama tüketimi, İstasyon ziyaretleri, Canlı istasyon durumu, Besleme programı)
+- **Uyarı & Bildirimler:** Dikkat gerektiren her durum önem sırasıyla tek listede. (Doğum ve kuruya ayırma, Gecikmiş aşı / gebelik kontrolü, Kritik stok, arınma, Mobil bildirim)
+- **Raporlar & Grafikler:** Sürü performansını ölçen hazır raporlar. (Sürü dağılımı, Döl verimi göstergeleri (KPI), Süt, sağlık, çıkış raporları, Filtreli Excel)
+- **Toplu İşlemler:** Onlarca hayvanı tek seferde işleyin. (Toplu aşı ve tedavi, Toplu tohumlama, Toplu grup değişikliği, RFID ile okutarak seçim)
+
+### Sürü yönetim programı ne işe yarar?
+
+Sürü yönetim programı; her hayvanın kimlik, sağlık, aşı, üreme, süt ve tartım kayıtlarını tek dijital kartta toplar, doğum ve aşı gibi takvimleri otomatik hesaplar, dikkat gerektiren durumları bildirir ve sürü performansını raporlar.
+
+### Sürü yönetim sistemi kendini nasıl amorti eder?
+
+Geri dönüş; kayıt ve rapor hazırlamaya harcanan iş gücünün azalmasından, kaçan tohumlama ve gecikmiş kontrollerin önlenmesinden, arınma süresi hatalarının ve ilaç-aşı stok firesinin düşmesinden gelir.
+
+- Defter, Excel ve fişlerle geçen saatler azalır
+- Tohumlama, gebelik kontrolü ve kuruya ayırma takvimi kaçmaz
+- Arınmadaki hayvanın ürünü yanlışlıkla satışa çıkmaz
+- İlaç ve aşı stoğunun her çıkışı hayvana bağlıdır
+
+### Çevrimdışı kantar nasıl çalışır?
+
+İnternet yokken kantar tartımları yerelde saklanır; bağlantı geldiğinde fotoğraflarıyla birlikte merkezi sunucuya otomatik aktarılır, böylece tartım kaydı kaybolmaz.
+
+Sürü Yönetim Sistemi teknik özellikleri
+
+| Özellik | Açıklama |
+| --- | --- |
+| Platformlar | Web paneli, iOS/Android uygulaması, Android RFID el terminali, Windows kantar istasyonu |
+| Veri yapısı | Dört platform tek merkezi sunucu ve tek veri tabanı; saha–ofis anlık senkronizasyon |
+| Otomatik kategori | Buzağı → dana/düve → gebe düve → inek geçişleri yaş ve üreme olaylarına göre |
+| Üreme durum makinesi | Tohumlama → gebelik kontrolü → gebe/boş → doğum; kurala bağlı, tutarsız durum oluşmaz |
+| Kantar | Seri port bağlantı, çoklu kamera, fiş yazıcı, çevrimdışı çalışma, otomatik senkron |
+| Entegrasyon | Sağım sistemi ve otomatik buzağı besleme verileri |
+| Güvenlik | Menü bazlı yetki (yok/görüntüle/düzenle), token tabanlı oturum, şifrelenmiş parolalar |
+| İzlenebilirlik | Kayıtlar silinmez; gerekçeli iptal ve iz kaydı |
+| Altyapı | .NET 8 Web API, SQL Server, React + TypeScript, React Native; bulutta veya işletme sunucusunda |
+
+Sürü kayıt yöntemlerinin karşılaştırması
+
+| Özellik | Defter / Excel | Genel çiftlik uygulaması | Comodo Sürü Yönetim Sistemi |
+| --- | --- | --- | --- |
+| RFID ile hayvan bulma | Yok | Değişken | El terminaliyle anında kart |
+| Kantar entegrasyonu | Yok | Nadiren | Fotoğraflı, çevrimdışı çalışan istasyon |
+| Arınma süresi hesabı | Elle | Değişken | İlaca göre otomatik |
+| Stok–tedavi bağlantısı | Yok | Kısmi | Kayıtla otomatik düşüm ve iade |
+| Kayıt silme | Mümkün | Genellikle mümkün | Silinmez, gerekçeli iptal |
+| Uyarlama ve yerinde destek | — | Sınırlı | Geliştirici ekipten, Antalya'da yerinde |
+
+### Sık sorulan sorular
+
+**Sürü yönetim programını telefondan kullanabilir miyim?**
+Evet. iOS ve Android uygulamasıyla hayvanı bulur, doğum, aşı, tedavi ve tohumlama kaydını sahadan girer, bildirimleri takip edersiniz.
+
+**Mevcut hayvan listemizi aktarabilir misiniz?**
+Evet. Mevcut hayvan listenizi Excel'den aktarıyor, ekibinizi eğitiyor ve sistemi işletmenize göre yapılandırıyoruz.
+
+**Ahırda internet yok; kantar çalışır mı?**
+Kantar istasyonu çevrimdışı çalışır; tartımlar yerelde saklanır, bağlantı gelince fotoğraflarıyla birlikte aktarılır.
+
+**Veteriner ve saha personeli aynı şeyleri mi görür?**
+Hayır. Her kullanıcıya menü bazında yetki verilir; örneğin saha personeli stok veya kullanıcı ekranlarını görmeyebilir.
+
+**Yanlış girilen kayıt silinebilir mi?**
+Sağlık, aşı, üreme, tartım ve süt kayıtları silinmez; iptal nedeni zorunludur ve iz kaydı tutulur. Bu, denetimde güvenilirlik sağlar.
+
+**Sağım sistemi ve buzağı besleme makinesiyle çalışır mı?**
+Sistem sağım sistemi ve otomatik buzağı besleme verilerini işleyecek şekilde tasarlanmıştır; markanızın veri aktarımını keşifte kontrol ediyoruz.
+
+**Resmi hayvan kayıt sisteminin yerine geçer mi?**
+Hayır. Resmi kayıt yükümlülükleri ayrıdır; sistem işletme içi yönetimi kolaylaştırır.
+
+---
+
+## HKS Yönetim Paneli: Hal Kayıt Sistemi Bildirimlerinizi Tek Panelden, Hatasız ve Hızlı Yapın
+
+Kaynak: https://comodoteknoloji.com/urunler/hks-yonetim-paneli · Son güncelleme: 2026-11-29
+
+HKS Yönetim Paneli; sebze-meyve halindeki alım, satış ve sevk işlemlerini Ticaret Bakanlığı'nın resmî Hal Kayıt Sistemi'ne (HKS) bildiren, birden fazla firmanın aynı anda kullanabildiği web tabanlı yönetim platformudur. Künye bazlı stok, satış, sevk, raporlama ve muhasebe/ERP aktarımı tek ekranda toplanır.
+
+### Öncesi ve sonrası
+
+**Bugün:**
+- Her bildirim için TC / vergi no, sıfat, ürün, birim, il-ilçe alanları tek tek giriliyor.
+- Stokta ne kaldığını görmek için gelen künyeler elle takip ediliyor.
+- Çok kalemli satışlarda veri girişi uzun ve hataya açık.
+- Firmada kim, ne zaman, hangi bildirimi yaptı belirsiz.
+
+**HKS Paneli ile:**
+- Kayıtlı alıcı/üretici ve araç rehberinden tek tıkla seçim.
+- Gelen bildirimlerden otomatik oluşan, künye bazlı stok listesi.
+- Sepet mantığıyla çok kalemli satış ve Excel'den yüzlerce satırlık toplu yükleme.
+- Tüm işlemler kullanıcı bazında aktivite kaydında; başarısız işlemde HKS hata mesajı görünür.
+
+### Kazanımlar
+
+- **Bildirim süresi kısalır:** Rehberden seçim, varsayılan sıfat ve sepetli satışla aynı bilgiler tekrar tekrar yazılmaz.
+- **Hatalı bildirim azalır:** Ürün, birim, sıfat ve il-ilçe listeleri HKS'den senkronize gelir; formlar doğru seçeneklerle dolar.
+- **Stok her an net:** Gelen bildirimler künye bazında stoka dönüşür; satılan düşer, kalan görünür.
+- **Muhasebeye tek tık:** Tamamlanan bildirimler Logo, Netsis, Mikro gibi ERP'lere e-Fatura / e-İrsaliye için aktarılır.
+- **Ekip kontrolü:** Her çalışan kendi rolüyle çalışır; kim, ne zaman, hangi bildirimi yaptı kayıt altında.
+- **Sahada işlem:** Mobil uyumlu panelle hal içinde telefon veya tabletten bildirim yapılır.
+
+### Modüller
+
+- **HKS Bağlantısı:** Firmanın resmî HKS kullanıcı adı, şifresi ve web servis şifresi tanımlanır. (Bağlantıyı test et, Şifreler şifreli saklanır, maskelenir, Referans verilerin arka plan senkronu)
+- **Üreticiler & Alıcılar:** Sürekli iş yapılan firmaların ve araç plakalarının rehberi. (TC / vergi no, unvan, varsayılan sıfat, Satış ekranında hazır liste, HKS kayıt sorgusu)
+- **Gelen Bildirimler:** Size yapılan bildirimler, yani deponuza giren mallar; stok buradan oluşur. (Tarih aralığıyla canlı sorgu, Künye ve miktar kontrolü)
+- **Satış & Sevk:** Stoktaki ürünleri sepete ekleyip satış/sevk bildirimini HKS'ye resmî olarak gönderin. (Kalem bazında miktar ve fiyat, Rehberden alıcı ve araç, Excel şablonuyla toplu yükleme, Künye numarası anında)
+- **Giden Bildirimler:** Yaptığınız satış/sevk bildirimlerini resmî kayıttan sorgulayın. (Künye, alıcı, miktar listesi, Tarih filtresi)
+- **Fatura & ERP:** Tamamlanan bildirimlerin muhasebe/ERP yazılımına aktarımı. (Netsis, Logo Tiger / Go, Mikro, Tekli veya toplu aktarım, e-Fatura / e-İrsaliye)
+- **Aktivite Kaydı:** Kim, ne zaman, hangi bildirimi yaptı ve sonuç ne oldu. (Son 500 işlem, Kullanıcıya göre arama, HKS hata mesajı)
+- **Firma Özeti:** Son 30 günün gelen/giden hacmi ve stok dağılımı grafikleri. (Hacim grafikleri, Stok dağılımı)
+- **Platform Yönetimi:** Platform sahibi için firma ekleme, aktif/pasif yapma ve analitik. (Sınırsız firma, Firma bazlı izole veri, Platform analitiği)
+
+### HKS bildirimi kimler için zorunludur?
+
+Sebze ve meyve ticaretinde halde yapılan her alım, satım ve sevk işleminin Ticaret Bakanlığı'nın Hal Kayıt Sistemi'ne (HKS) bildirilmesi gerekir; komisyoncu, tüccar, üretici ve market gibi sıfatlarla işlem yapan tüm taraflar bu bildirim düzeninin parçasıdır.
+
+Bildirim yükümlülüklerinizin güncel kapsamını Ticaret Bakanlığı Hal Kayıt Sistemi duyurularından ve mali müşavirinizden doğrulayın. HKS Yönetim Paneli bu bildirimleri hızlandıran ve kayıt altına alan bir araçtır; yükümlülüğün kendisini değiştirmez.
+
+### HKS'de künye nedir?
+
+Künye, her bildirimde HKS'nin verdiği benzersiz numaradır; malın kimliğidir ve sonraki satışlarda referans olarak kullanılır. HKS Yönetim Paneli gelen bildirimlerdeki künyelerden otomatik stok oluşturur.
+
+### HKS Yönetim Paneli nasıl çalışır?
+
+Mal gelir ve gelen bildirim olarak stokunuza düşer; stoktan ürün seçip alıcı, miktar ve fiyatı girersiniz; satış HKS'ye resmî olarak bildirilir ve künye numarası alınır; mal araç plakasıyla sevk edilir; tamamlanan kayıt muhasebe/ERP yazılımına fatura olarak aktarılır.
+
+- 01 Mal gelir (gelen bildirim → stok)
+- 02 Satış yapılır (sepet)
+- 03 HKS'ye bildirilir (künye)
+- 04 Sevk edilir (araç plakası)
+- 05 Faturalanır (ERP)
+
+### HKS programı kendini nasıl amorti eder?
+
+Geri dönüş; her bildirimde tekrar girilen bilgilerin ortadan kalkmasıyla azalan veri girişi süresinden, hatalı bildirim ve düzeltme işlerinin azalmasından ve stok ile muhasebe aktarımının elle yapılmamasından gelir.
+
+HKS Yönetim Paneli özellikleri
+
+| Özellik | Açıklama |
+| --- | --- |
+| HKS entegrasyonu | Ticaret Bakanlığı HKS resmî SOAP web servisleri (bildirim, genel, ürün servisleri) |
+| Çok firmalı yapı | Tek kurulumda sınırsız firma; veri, kullanıcı ve HKS hesabı firmalar arasında tamamen izole |
+| Roller | Platform Admin, Firma Admin, Firma Kullanıcı; yetkisi olmayan sayfa görünmez |
+| Toplu bildirim | Sepetli çok kalemli satış, Excel şablonuyla yüzlerce satır |
+| Referans veri önbelleği | Ürün, birim, sıfat, il/ilçe, hal içi işyeri listeleri arka planda senkronize |
+| Güvenlik | Şifrelenmiş HKS bilgileri, JWT oturum ve token yenileme, rol bazlı yetki |
+| Denetim kaydı | Her bildirim kullanıcı, zaman, sonuç ve HKS hata mesajıyla kayıtlı |
+| ERP aktarımı | Netsis, Logo Tiger / Go, Mikro vb.; e-Fatura / e-İrsaliye |
+| Kullanım kolaylığı | Her ekranda "Nasıl kullanılır?" paneli, öğrenim rehberi ve terimler sözlüğü; mobil uyumlu |
+
+HKS bildirim yöntemlerinin karşılaştırması
+
+| Özellik | HKS ekranından elle | HKS Yönetim Paneli |
+| --- | --- | --- |
+| Alıcı / araç bilgisi | Her seferinde yazılır | Rehberden tek tıkla |
+| Çok kalemli satış | Kalem kalem | Sepet + Excel toplu yükleme |
+| Stok takibi | Künyeler elle izlenir | Gelen bildirimlerden otomatik |
+| Ekip ve yetki | Ortak hesap | Kullanıcı ve rol bazlı |
+| Kim ne yaptı | Belirsiz | Aktivite kaydında |
+| Muhasebe aktarımı | Elle | ERP'ye tekli / toplu |
+
+### Sık sorulan sorular
+
+**HKS şifrelerimiz güvende mi?**
+HKS şifreleri veri tabanında şifreli tutulur ve arayüzde hiçbir zaman açık gösterilmez.
+
+**Excel'den toplu bildirim yapabilir miyim?**
+Evet. Excel şablonunu indirip doldurur ve yüklersiniz; yüzlerce satırlık satış tek seferde bildirilir.
+
+**Hangi muhasebe programlarına aktarım var?**
+Netsis, Logo Tiger / Go, Mikro gibi muhasebe/ERP yazılımlarına tekli veya toplu fatura aktarımı yapılabilir.
+
+**Birden fazla çalışan aynı anda kullanabilir mi?**
+Evet. Her çalışan kendi hesabıyla ve rolüne göre yetkiyle çalışır; tüm işlemler aktivite kaydında görünür.
+
+**Telefondan kullanılabilir mi?**
+Panel mobil uyumludur; hal içinde telefon veya tabletten işlem yapılabilir.
+
+**Ayrılan çalışanın hesabı ne olur?**
+Hesap silinmeden pasifleştirilir; geçmiş işlemleri kayıtta kalır.
+
+**Bildirim başarısız olursa ne olur?**
+HKS'nin döndürdüğü hata mesajı aktivite kaydında görünür; hatanın nedeni düzeltilip işlem yeniden yapılır.
+
+---
+
+## Hotalyze: Otelinizin 9 Platformdaki Tüm Yorumları Tek Ekranda, Tek Ölçekte
+
+Kaynak: https://comodoteknoloji.com/urunler/hotalyze · Son güncelleme: 2026-11-29
+
+Hotalyze; otelin Google, Tripadvisor, HolidayCheck, Expedia, Agoda, OtelPuan, TopHotels, Zoover ve Check24'teki misafir yorumlarını otomatik toplayan, farklı puan ölçeklerini tek 10'luk ölçekte birleştiren ve ekibin her gün kullanabileceği itibar raporlarına dönüştüren online itibar analiz platformudur.
+
+### Öncesi ve sonrası
+
+**Bugün:**
+- Her platforma tek tek girmek gerekiyor.
+- Google 5, HolidayCheck 6, Expedia 10 üzerinden puanlıyor; kıyas yapılamıyor.
+- Cevapsız ve olumsuz yorumlar gözden kaçıyor.
+- Almanca, İngilizce, Rusça yorumlar farklı ekranlarda, farklı formatlarda.
+- "Geçen aya göre daha mı iyiyiz?" sorusunun cevabı Excel'de elle hazırlanıyor.
+
+**Hotalyze ile:**
+- Tek panel, tek dil, tek ölçek.
+- Tüm platform puanları 10'luk ölçeğe çevrilir ve yan yana kıyaslanır.
+- Cevapsız yorumlar tek tıkla listelenir; cevaplama oranı her platform için ölçülür.
+- Yorumlar olumlu, nötr ve olumsuz olarak otomatik sınıflandırılır.
+- İki dönem tek tuşla karşılaştırılır; artış ve düşüşler kartlarda görünür.
+
+### Kazanımlar
+
+- **Rapor hazırlama biter:** Platformları gezip Excel'de birleştirme işi ortadan kalkar; rapor her an hazırdır.
+- **Olumsuz yorum kaçmaz:** Cevapsız ve olumsuz yorumlar filtrelenir; ekip önceliği hemen görür.
+- **Departmana yönelik aksiyon:** Temizlik, konum, hizmet, yemek gibi kategori puanları zayıf noktayı gösterir.
+- **Misafir profilini tanıyın:** Seyahat tipi ve yorum dili dağılımı satış ve pazarlama hedeflemesine yön verir.
+- **Zincir yönetimi:** Birden fazla otel tek kullanıcıyla, üst menüden geçişle yönetilir.
+- **Kurulum yükü yok:** Platform bağlantılarını biz tanımlarız; veri kendiliğinden akar.
+
+### Modüller
+
+- **Konsolide İtibar Özeti:** Tüm platformlar tek tabloda; dört temel gösterge. (Genel ortalama (10 üzerinden), Toplam yorum, Memnuniyet oranı, Cevaplama oranı)
+- **Platform Detay Raporları:** Her platform için derinlemesine rapor. (Puan trendi, Puan dağılımı, Kategori puanları, Misafir profili ve dil)
+- **Yorum Takibi:** Her yorum düzenli bir kartta. (Olumlu / nötr / olumsuz filtre, Cevapsız filtre, Arama ve sıralama, Çeviri ve otel yanıtı)
+- **Dönem Karşılaştırma:** İstenen iki dönemi tek tuşla karşılaştırma. (Ortalama değişimi, Yorum sayısı değişimi, Memnuniyet ve cevaplama değişimi)
+- **Ekip ve Yetki:** Genel müdür her şeyi, ön büro yalnızca kendi platformlarını görür. (Otel yöneticisi, Rol bazlı personel, Anında geçerli yetki)
+- **Modüler Paketler:** Otele yalnızca satın aldığı raporlar açılır. (Platform bazlı modül, Yeni platform ekleme, Abonelik yönetimi)
+
+### Hotalyze hangi platformlardaki yorumları toplar?
+
+Hotalyze; Google, Tripadvisor, HolidayCheck, Expedia, Agoda, OtelPuan, TopHotels, Zoover ve Check24 olmak üzere dokuz platformdaki yorumları, puanları ve otel yanıtlarını düzenli olarak toplar.
+
+Platformlar ve puan ölçekleri
+
+| Platform | Kendi ölçeği |
+| --- | --- |
+| Google | 5 üzerinden |
+| Tripadvisor | 5 üzerinden |
+| HolidayCheck | 6 üzerinden |
+| Expedia | 10 üzerinden |
+| Agoda | 10 üzerinden |
+| OtelPuan | 10 üzerinden |
+| TopHotels | 5 üzerinden |
+| Zoover | 10 üzerinden |
+| Check24 | 10 üzerinden |
+
+
+### Farklı puan ölçekleri nasıl karşılaştırılır?
+
+Hotalyze her platformu kendi ölçeğinde gösterir, itibar özetinde ise tüm puanları 10'luk ölçeğe çevirir; böylece HolidayCheck'teki 6 üzerinden bir puan ile Expedia'daki 10 üzerinden bir puan aynı grafikte yan yana durabilir.
+
+### Yorumlar nasıl olumlu veya olumsuz sınıflandırılır?
+
+Her yorum puanına göre sınıflanır: 10 üzerinden 7,5 ve üzeri olumlu, 5 ve altı olumsuz, arası nötr kabul edilir; tüm platformlarda aynı eşik kullanılır.
+
+Hotalyze özellikleri
+
+| Özellik | Açıklama |
+| --- | --- |
+| Veri toplama | Platform başına ayrı tarayıcı; yorum, puan, otel yanıtı ve platform genel puanı |
+| Birleştirme | Dokuz formattaki veri ortak yapıya; puanlar 10'luk ölçeğe, seyahat tipi ve diller ortak Türkçe etiketlere |
+| Yetki | Süper admin, otel yöneticisi, personel; menü bazlı ve anında geçerli |
+| Çoklu otel | Bir kullanıcı birden fazla otele bağlanır, üst menüden geçiş yapar |
+| Güvenli giriş | E-posta ve şifre, e-postayla şifre sıfırlama; aboneliği biten otelin erişimi otomatik kapanır |
+| Altyapı | .NET 10 Web API, Next.js + React panel, SQL Server, Python veri toplama |
+
+Otel itibar takibi yöntemlerinin karşılaştırması
+
+| Özellik | Platformları tek tek gezmek | Excel ile rapor | Hotalyze |
+| --- | --- | --- | --- |
+| Tüm platformlar tek ekranda | Hayır | Elle birleştirilir | Evet, otomatik |
+| Ortak puan ölçeği | Hayır | Elle çevrilir | 10'luk ölçek, otomatik |
+| Cevapsız yorum listesi | Platform platform | Yok | Tek tıkla |
+| Dönem karşılaştırma | Yok | Elle | Tek tuşla |
+| Ekip yetkisi | Ortak şifreler | Dosya paylaşımı | Rol bazlı |
+
+### Sık sorulan sorular
+
+**Hotalyze kurulumu için ne yapmamız gerekiyor?**
+Otelinizin yapması gereken bir şey yok. Platform bağlantılarını biz tanımlarız, veri kendiliğinden akar; ilk raporunuz birkaç gün içinde hazır olur.
+
+**Otel zinciri için uygun mu?**
+Evet. Bir kullanıcı birden fazla otele bağlanabilir ve üst menüden oteller arasında geçiş yapabilir.
+
+**Ön büro tüm raporları görür mü?**
+Hayır. Personel yalnızca rolüne verilen menüleri görür; örneğin yalnızca Google ve Tripadvisor raporları.
+
+**Yabancı dildeki yorumlar okunabiliyor mu?**
+Platform çeviri sunuyorsa orijinal metinle çeviri arasında tek tıkla geçilebilir; yorum dilleri ortak etiketlerde toplanır.
+
+**Yalnızca bazı platformları alabilir miyiz?**
+Evet. Paketler modülerdir; otele yalnızca satın aldığı raporlar açılır.
+
+**Abonelik bitince ne olur?**
+Aboneliği biten veya pasif edilen otelin erişimi otomatik kapanır.
+
+---
+
+## HKS Bildirimi Nasıl Yapılır? Hal Kayıt Sistemi Rehberi: Künye, Sıfat, Stok ve Toplu Bildirim
+
+Kaynak: https://comodoteknoloji.com/bilgi-bankasi/hks-bildirimi-nasil-yapilir · Yazar: Comodo Teknoloji Mühendislik Ekibi · Son güncelleme: 2026-11-29
+
+**HKS bildirimi**, sebze ve meyve halinde yapılan alım, satım ve sevk işlemlerinin T.C. Ticaret Bakanlığı'nın resmî **Hal Kayıt Sistemi**'ne (HKS) kaydedilmesidir. Her bildirimde HKS bir **künye** numarası verir ve bu numara malın sonraki satışlarında kimliği olarak kullanılır. Bu rehber; komisyoncu, tüccar ve üreticilerin HKS'de en çok karşılaştığı kavramları, bildirim akışını, sık yapılan hataları ve bildirim yükünü azaltan yöntemleri anlatır.
+
+> Bu yazı teknik bir rehberdir, hukuki veya mali görüş değildir. Yükümlülüklerinizin güncel hâlini Ticaret Bakanlığı duyurularından ve mali müşavirinizden doğrulayın.
+
+## HKS'de bilinmesi gereken temel terimler nelerdir?
+
+**HKS'yi doğru kullanmak için künye, sıfat, gelen-giden bildirim, sevk ve rüsum kavramlarının bilinmesi gerekir.**
+
+| Terim | Anlamı |
+| --- | --- |
+| HKS | Hal Kayıt Sistemi; sebze-meyve ticaretinin Ticaret Bakanlığı'na bildirildiği devlet sistemi |
+| Bildirim | Bir malın alımı, satışı veya sevkinin HKS'ye resmî olarak kaydedilmesi |
+| Künye | Her bildirimde HKS'nin verdiği benzersiz numara; malın kimliği |
+| Gelen bildirim | Başka firmanın size yaptığı bildirim; stokunuzu oluşturur |
+| Giden bildirim | Sizin başka firmaya yaptığınız satış/sevk bildirimi |
+| Sıfat | Firmanın HKS'deki rolü: komisyoncu, tüccar, üretici, market vb. |
+| Sevk | Malın araçla taşınması; araç plakası ve gidecek yer bilgisi gerekir |
+| Rüsum | Hal içinde yapılan satışlardan alınan belediye payı |
+
+## HKS'de bir malın yolculuğu nasıl ilerler?
+
+**Mal gelir, satılır, HKS'ye bildirilir, sevk edilir ve faturalanır; her adım bir öncekinin künyesine dayanır.**
+
+1. **Mal gelir:** Üretici veya başka bir firma size bildirim yapar; bu "gelen bildirim" stokunuz olur.
+2. **Satış yapılır:** Stoktan ürün seçilir; alıcı, miktar ve fiyat girilir.
+3. **HKS'ye bildirilir:** Satış resmî olarak gönderilir; HKS yeni bir künye numarası verir.
+4. **Sevk edilir:** Mal araç plakasıyla alıcıya gider; kayıt "giden bildirim" olarak görünür.
+5. **Faturalanır:** Tamamlanan kayıt muhasebe veya ERP yazılımına fatura olarak aktarılır.
+
+## HKS bildiriminde en sık yapılan hatalar nelerdir?
+
+**En sık hatalar; yanlış sıfat seçimi, alıcının TC veya vergi numarasının hatalı girilmesi, ürün-birim uyumsuzluğu, stokta olmayan künyeden satış yapılması ve araç plakasının eksik yazılmasıdır.**
+
+- Aynı alıcı için her seferinde bilgilerin elle yazılması ve yazım hataları
+- Elde kalan miktarın künye bazında takip edilmemesi
+- Çok kalemli satışlarda kalemlerin tek tek girilmesi sırasında atlama
+- Firmada kimin hangi bildirimi yaptığının bilinmemesi
+- Başarısız bildirimin fark edilmemesi
+
+Bu hataların çoğu, bilginin bir kez kaydedilip tekrar kullanılmasıyla ve sistemin ürün, birim, sıfat, il-ilçe listelerinin HKS'den doğrudan alınmasıyla önlenebilir.
+
+## HKS ekranından elle bildirim ile HKS programı arasındaki fark nedir?
+
+**HKS'nin web servislerini kullanan bir program, aynı resmî bildirimi yapar; farkı veri girişini, stok takibini ve ekip kontrolünü otomatikleştirmesidir.**
+
+| Konu | Elle bildirim | HKS programı (örnek: HKS Yönetim Paneli) |
+| --- | --- | --- |
+| Alıcı / araç bilgisi | Her seferinde yazılır | Rehberden tek tıkla |
+| Çok kalemli satış | Kalem kalem | Sepet ve Excel ile toplu |
+| Stok | Künyeler elle izlenir | Gelen bildirimlerden otomatik |
+| Ekip | Ortak hesap | Kullanıcı ve rol bazlı |
+| İşlem geçmişi | Belirsiz | Kullanıcı, zaman, sonuç ve hata mesajıyla |
+| Muhasebe | Elle aktarım | ERP'ye tekli veya toplu aktarım |
+
+## HKS programı seçerken nelere dikkat edilmeli?
+
+**HKS şifrelerinin şifreli saklanması, ekip için ayrı kullanıcı ve yetki, toplu bildirim, künye bazlı stok, işlem kaydı ve muhasebe aktarımı en önemli ölçütlerdir.**
+
+- **Güvenlik:** HKS kullanıcı adı ve şifreleri veri tabanında şifreli tutulmalı, ekranda açık gösterilmemelidir.
+- **Yetki:** Her çalışan kendi hesabıyla çalışmalı; ayrılan çalışanın hesabı pasifleştirilebilmelidir.
+- **Toplu işlem:** Çok kalemli satış ve Excel ile toplu yükleme desteklenmelidir.
+- **Denetim kaydı:** Her bildirimin kim tarafından, ne zaman yapıldığı ve sonucu görülebilmelidir.
+- **Muhasebe:** Kullandığınız muhasebe yazılımına (Logo, Netsis, Mikro vb.) aktarım olmalıdır.
+- **Mobil:** Hal içinde telefon veya tabletten işlem yapılabilmelidir.
+
+## HKS bildirim yükü nasıl azaltılır?
+
+**Sık çalışılan alıcı, üretici ve araçları bir kez kaydedip bildirimlerde listeden seçmek, stoku gelen bildirimlerden otomatik oluşturmak ve çok kalemli satışları toplu göndermek bildirim süresini belirgin biçimde kısaltır.**
+
+Bu işleri tek ekranda yapan [HKS Yönetim Paneli](/urunler/hks-yonetim-paneli), çok firmalı yapısı sayesinde komisyoncu birlikleri ve birden fazla firmayı yöneten muhasebe büroları tarafından da kullanılabilir. Ürün sayfasındaki amortisman hesaplayıcıyla, bildirim için harcadığınız saatlerin maliyetini kendi rakamlarınızla hesaplayabilirsiniz.
+
+## Sonuç
+
+**HKS bildirimi zorunlu bir iş akışıdır; doğru araçla günlük rutinin hızlı, hatasız ve izlenebilir bir parçasına dönüşür.** [HKS Yönetim Paneli](/urunler/hks-yonetim-paneli) sayfasını inceleyebilir, kendi HKS hesabınızla [demo talep edebilir](/ucretsiz-kesif?urun=hks-yonetim-paneli) veya özel entegrasyon ihtiyaçlarınız için [yazılım geliştirme](/cozumler/yazilim) hizmetimize göz atabilirsiniz.
+
+### Sık sorulan sorular
+
+**HKS nedir?**
+HKS, Hal Kayıt Sistemi'dir. Sebze ve meyve ticaretinde yapılan alım, satım ve sevk işlemlerinin T.C. Ticaret Bakanlığı'na resmî olarak bildirildiği devlet sistemidir.
+
+**HKS'de künye nedir?**
+Künye, her bildirimde HKS'nin verdiği benzersiz numaradır. Malın kimliğidir ve sonraki satışlarda referans olarak kullanılır.
+
+**Gelen bildirim ile giden bildirim arasındaki fark nedir?**
+Gelen bildirim, başka bir firmanın size yaptığı bildirimdir ve stokunuzu oluşturur. Giden bildirim ise sizin başka bir firmaya yaptığınız satış veya sevk bildirimidir.
+
+**HKS'ye toplu bildirim yapılabilir mi?**
+HKS'nin web servislerini kullanan programlarla çok kalemli satışlar tek seferde gönderilebilir. HKS Yönetim Paneli'nde Excel şablonuyla yüzlerce satır toplu yüklenebilir.
+
+**HKS bildirimleri muhasebe programına aktarılabilir mi?**
+Evet. HKS Yönetim Paneli gibi programlar tamamlanan bildirimleri Logo, Netsis, Mikro gibi muhasebe ve ERP yazılımlarına fatura olarak aktarabilir.
+
+### Kaynaklar
+
+1. [Hal Kayıt Sistemi (HKS)](https://hks.hal.gov.tr) — T.C. Ticaret Bakanlığı
+2. 5957 sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanun — Mevzuat Bilgi Sistemi (T.C. Cumhurbaşkanlığı), 2010
+
+---
+
 ## RFID Nedir, Nasıl Çalışır? LF, HF, NFC ve UHF Farkı (2026 Rehberi)
 
 Kaynak: https://comodoteknoloji.com/bilgi-bankasi/rfid-nedir-uhf-hf-nfc-farki · Yazar: Comodo Teknoloji Mühendislik Ekibi · Son güncelleme: 2026-11-23
@@ -2295,7 +2844,7 @@ Detaylı kapsam için [otel RFID çözümlerimize](/cozumler/otel-rfid) bakabili
 
 ## Sonuç
 
-**RFID, otel ve çamaşırhanede tekstil yönetimini tahminden ölçüme taşır.** Kaybın nerede oluştuğunu görmek, ürün ömrünü bilmek ve mutabakatı veriye bağlamak için [otel RFID](/cozumler/otel-rfid) ve [çamaşırhane RFID](/cozumler/camasirhane-rfid) çözümlerimizi inceleyebilir veya [ücretsiz keşif](/ucretsiz-kesif) planlayabilirsiniz.
+**RFID, otel ve çamaşırhanede tekstil yönetimini tahminden ölçüme taşır.** Kendi geliştirdiğimiz [ComodoRFID](/urunler/comodorfid-otel-envanter) oda sayımı, zimmet, çamaşırhane transferi ve kayıp raporunu tek panelde toplar; bir katı etiketleyip ilk sayımı sizinle birlikte yapıyoruz. Kaybın nerede oluştuğunu görmek, ürün ömrünü bilmek ve mutabakatı veriye bağlamak için [otel RFID](/cozumler/otel-rfid) ve [çamaşırhane RFID](/cozumler/camasirhane-rfid) çözümlerimizi inceleyebilir veya [ücretsiz keşif](/ucretsiz-kesif) planlayabilirsiniz.
 
 ### Sık sorulan sorular
 
@@ -2395,7 +2944,7 @@ Vücut kondisyon puanı veya canlı ağırlık tahmini gibi ileri analizler ara�
 
 ## Sonuç
 
-**İnek takip sistemi, bakıcının gözünü ve defterini dijital bir karar destek sistemiyle güçlendirir; doğru başlangıç noktası çiftliğin en çok zaman kaybettiği veya en çok risk taşıdığı süreçtir.** [Büyükbaş takip sistemi](/cozumler/buyukbas-hayvan-takip) sayfasını inceleyebilir, görüntü işlemenin diğer kullanım alanları için [görüntü işleme rehberini](/bilgi-bankasi/goruntu-isleme-nedir-isletmelerde-kullanim) okuyabilir veya [ücretsiz keşif](/ucretsiz-kesif) planlayabilirsiniz.
+**İnek takip sistemi, bakıcının gözünü ve defterini dijital bir karar destek sistemiyle güçlendirir; doğru başlangıç noktası çiftliğin en çok zaman kaybettiği veya en çok risk taşıdığı süreçtir.** Kendi geliştirdiğimiz [Sürü Yönetim Sistemi](/urunler/suru-yonetim-sistemi); hayvan kartı, aşı, üreme, süt, kantar ve ilaç stoğunu web, mobil, RFID el terminali ve kantar istasyonunda birleştirir. Sayfadaki amortisman hesaplayıcıyla geri dönüş süresini kendi rakamlarınızla görebilirsiniz. [Büyükbaş takip sistemi](/cozumler/buyukbas-hayvan-takip) sayfasını inceleyebilir, görüntü işlemenin diğer kullanım alanları için [görüntü işleme rehberini](/bilgi-bankasi/goruntu-isleme-nedir-isletmelerde-kullanim) okuyabilir veya [ücretsiz keşif](/ucretsiz-kesif) planlayabilirsiniz.
 
 ### Sık sorulan sorular
 

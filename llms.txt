@@ -45,6 +45,13 @@
 - [Konyaaltı](https://comodoteknoloji.com/bolgeler/konyaalti): Konyaaltı'ndaki konut siteleri, sahil restoranları, kafeler ve şehir otelleri için plaka tanıma, CCTV, 5651 uyumlu Wi-Fi.
 - [Muratpaşa](https://comodoteknoloji.com/bolgeler/muratpasa): Muratpaşa ve Lara'daki ofisler, şehir otelleri, klinikler ve mağazalar için network, siber güvenlik, kamera ve 5651 çözümleri.
 
+## Ürünler
+
+- [ComodoRFID Otel Envanter ve Tekstil Takip Sistemi](https://comodoteknoloji.com/urunler/comodorfid-otel-envanter): ComodoRFID; otellerin demirbaş ve tekstil envanterini UHF RFID etiketlerle izleyen, oda oda sayım yapan, zimmet ve çamaşırhane transferlerini kaydeden ve kaybolan ürünü raporlayan web ve Android tabanlı envanter sistemidir. Saatler süren elle sayımı dakikalara indirir; her hareketi kullanıcı ve saat bilgisiyle kayıt altına alır.
+- [Comodo Sürü Yönetim Sistemi](https://comodoteknoloji.com/urunler/suru-yonetim-sistemi): Comodo Sürü Yönetim Sistemi; hayvan kartından sağlık kayıtlarına, tohumlamadan süt verimine, kantardan ilaç stoğuna kadar büyükbaş işletmesinin tüm süreçlerini tek platformda toplayan, web paneli, iOS/Android uygulaması, RFID el terminali ve kantar istasyonuyla sahada ve ofiste aynı anda çalışan sürü yönetim programıdır.
+- [HKS Yönetim Paneli](https://comodoteknoloji.com/urunler/hks-yonetim-paneli): HKS Yönetim Paneli; sebze-meyve halindeki alım, satış ve sevk işlemlerini Ticaret Bakanlığı'nın resmî Hal Kayıt Sistemi'ne (HKS) bildiren, birden fazla firmanın aynı anda kullanabildiği web tabanlı yönetim platformudur. Künye bazlı stok, satış, sevk, raporlama ve muhasebe/ERP aktarımı tek ekranda toplanır.
+- [Hotalyze Otel Online İtibar Analizi](https://comodoteknoloji.com/urunler/hotalyze): Hotalyze; otelin Google, Tripadvisor, HolidayCheck, Expedia, Agoda, OtelPuan, TopHotels, Zoover ve Check24'teki misafir yorumlarını otomatik toplayan, farklı puan ölçeklerini tek 10'luk ölçekte birleştiren ve ekibin her gün kullanabileceği itibar raporlarına dönüştüren online itibar analiz platformudur.
+
 ## Araçlar
 
 - [Ağ Yenileme Tasarruf Hesaplayıcı](https://comodoteknoloji.com/araclar/ag-yenileme-hesaplayici): Wi-Fi yenilemesinin iş gücü tasarrufunu ve önerilen AP sayısını hesaplayın.
@@ -53,6 +60,7 @@
 
 ## Rehberler
 
+- [HKS Bildirimi Nasıl Yapılır? Hal Kayıt Sistemi Rehberi: Künye, Sıfat, Stok ve Toplu Bildirim](https://comodoteknoloji.com/bilgi-bankasi/hks-bildirimi-nasil-yapilir): Komisyoncu ve tüccarlar için Hal Kayıt Sistemi (HKS) rehberi: bildirim türleri, künye, sıfat, gelen-giden bildirim, sık hatalar ve bildirimleri hızlandıran HKS programları.
 - [RFID Nedir, Nasıl Çalışır? LF, HF, NFC ve UHF Farkı (2026 Rehberi)](https://comodoteknoloji.com/bilgi-bankasi/rfid-nedir-uhf-hf-nfc-farki): RFID'nin çalışma prensibi, pasif ve aktif etiketler, LF-HF-NFC-UHF frekans farkları, okuma mesafesi ve işletmeler için doğru teknoloji seçimi.
 - [RFID mi, Barkod mu, QR mı, BLE mi? Takip Sistemlerinin Karşılaştırması](https://comodoteknoloji.com/bilgi-bankasi/rfid-mi-barkod-mu-karsilastirma): Envanter, tekstil ve demirbaş takibinde RFID, barkod, QR kod, BLE beacon ve manuel sayım yöntemlerinin karşılaştırması; hangi işletme hangisini seçmeli?
 - [Otel ve Çamaşırhanede RFID ile Tekstil Takibi: Havlu, Çarşaf ve Üniforma Rehberi](https://comodoteknoloji.com/bilgi-bankasi/otel-camasirhane-rfid-tekstil-takibi): Otel ve endüstriyel çamaşırhanelerde RFID tekstil takibi nasıl kurulur: etiket seçimi, tünel okuyucu, kirli-temiz mutabakat, havuz havlusu takibi ve PMS entegrasyonu.
